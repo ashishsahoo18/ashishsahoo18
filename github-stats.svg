@@ -4,23 +4,23 @@
   <rect x="0.5" y="0.5" width="799" height="559" rx="10" fill="#121212" stroke="#3a3a3a"/>
   <g font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif">
     <text x="60" y="52" font-size="28" font-weight="700" fill="#ff3b3b">📊 GitHub Statistics - @ashishsahoo18</text>
-    <path d="M210.000 80.000 A125 125 0 1 1 102.809 269.305 L148.258 242.040 A72 72 0 1 0 210.000 133.000 Z" fill="#3572A5" stroke="#121212" stroke-width="1.5"/>
-    <path d="M102.809 269.305 A125 125 0 0 1 91.094 166.448 L141.510 182.794 A72 72 0 0 0 148.258 242.040 Z" fill="#f1e05a" stroke="#121212" stroke-width="1.5"/>
-    <path d="M91.094 166.448 A125 125 0 0 1 143.553 99.124 L171.727 144.015 A72 72 0 0 0 141.510 182.794 Z" fill="#563d7c" stroke="#121212" stroke-width="1.5"/>
-    <path d="M143.553 99.124 A125 125 0 0 1 201.289 80.304 L204.983 133.175 A72 72 0 0 0 171.727 144.015 Z" fill="#e34c26" stroke="#121212" stroke-width="1.5"/>
+    <path d="M210.000 80.000 A125 125 0 1 1 102.728 269.170 L148.212 241.962 A72 72 0 1 0 210.000 133.000 Z" fill="#3572A5" stroke="#121212" stroke-width="1.5"/>
+    <path d="M102.728 269.170 A125 125 0 0 1 91.118 166.373 L141.524 182.751 A72 72 0 0 0 148.212 241.962 Z" fill="#f1e05a" stroke="#121212" stroke-width="1.5"/>
+    <path d="M91.118 166.373 A125 125 0 0 1 143.620 99.082 L171.765 143.991 A72 72 0 0 0 141.524 182.751 Z" fill="#563d7c" stroke="#121212" stroke-width="1.5"/>
+    <path d="M143.620 99.082 A125 125 0 0 1 201.289 80.304 L204.983 133.175 A72 72 0 0 0 171.765 143.991 Z" fill="#e34c26" stroke="#121212" stroke-width="1.5"/>
     <path d="M201.289 80.304 A125 125 0 0 1 207.958 80.017 L208.824 133.010 A72 72 0 0 0 204.983 133.175 Z" fill="#89e051" stroke="#121212" stroke-width="1.5"/>
     <path d="M207.958 80.017 A125 125 0 0 1 209.529 80.001 L209.729 133.001 A72 72 0 0 0 208.824 133.010 Z" fill="#f34b7d" stroke="#121212" stroke-width="1.5"/>
     <path d="M209.529 80.001 A125 125 0 0 1 209.686 80.000 L209.819 133.000 A72 72 0 0 0 209.729 133.001 Z" fill="#6c757d" stroke="#121212" stroke-width="1.5"/>
     <path d="M209.686 80.000 A125 125 0 0 1 210.000 80.000 L210.000 133.000 A72 72 0 0 0 209.819 133.000 Z" fill="#5a5a5a" stroke="#121212" stroke-width="1.5"/>
     
     <circle cx="450" cy="96" r="8" fill="#3572A5"/>
-    <text x="472" y="101" font-size="14" font-family="'SFMono-Regular',Consolas,'Liberation Mono',monospace" fill="#e6e6e6">Python (66.40%)</text>
+    <text x="472" y="101" font-size="14" font-family="'SFMono-Regular',Consolas,'Liberation Mono',monospace" fill="#e6e6e6">Python (66.42%)</text>
     <circle cx="450" cy="128" r="8" fill="#f1e05a"/>
-    <text x="472" y="133" font-size="14" font-family="'SFMono-Regular',Consolas,'Liberation Mono',monospace" fill="#e6e6e6">JavaScript (13.59%)</text>
+    <text x="472" y="133" font-size="14" font-family="'SFMono-Regular',Consolas,'Liberation Mono',monospace" fill="#e6e6e6">JavaScript (13.58%)</text>
     <circle cx="450" cy="160" r="8" fill="#563d7c"/>
     <text x="472" y="165" font-size="14" font-family="'SFMono-Regular',Consolas,'Liberation Mono',monospace" fill="#e6e6e6">CSS (11.09%)</text>
     <circle cx="450" cy="192" r="8" fill="#e34c26"/>
-    <text x="472" y="197" font-size="14" font-family="'SFMono-Regular',Consolas,'Liberation Mono',monospace" fill="#e6e6e6">HTML (7.81%)</text>
+    <text x="472" y="197" font-size="14" font-family="'SFMono-Regular',Consolas,'Liberation Mono',monospace" fill="#e6e6e6">HTML (7.80%)</text>
     <circle cx="450" cy="224" r="8" fill="#89e051"/>
     <text x="472" y="229" font-size="14" font-family="'SFMono-Regular',Consolas,'Liberation Mono',monospace" fill="#e6e6e6">Shell (0.85%)</text>
     <circle cx="450" cy="256" r="8" fill="#f34b7d"/>
@@ -29,11 +29,11 @@
     <text x="472" y="293" font-size="14" font-family="'SFMono-Regular',Consolas,'Liberation Mono',monospace" fill="#e6e6e6">PowerShell (0.02%)</text>
     <text x="450" y="326" font-size="12" font-family="'SFMono-Regular',Consolas,monospace" fill="#8a8a8a">+ 2 more languages (0.04%)</text>
     <text x="60" y="378" font-size="15" fill="#ff3b3b">📅 Last updated:</text>
-    <text x="345" y="378" font-size="15" font-weight="700" font-family="'SFMono-Regular',Consolas,'Liberation Mono',monospace" fill="#ffffff">23 Dec 2026</text>
+    <text x="345" y="378" font-size="15" font-weight="700" font-family="'SFMono-Regular',Consolas,'Liberation Mono',monospace" fill="#ffffff">24 Dec 2026</text>
     <text x="60" y="403" font-size="15" fill="#ff3b3b">📌 Featured repository:</text>
-    <text x="345" y="403" font-size="15" font-weight="700" font-family="'SFMono-Regular',Consolas,'Liberation Mono',monospace" fill="#ffffff">ashishsahoo18/ashishsahoo18</text>
+    <text x="345" y="403" font-size="15" font-weight="700" font-family="'SFMono-Regular',Consolas,'Liberation Mono',monospace" fill="#ffffff">ashishsahoo18/my-own-voice-assistant</text>
     <text x="60" y="428" font-size="15" fill="#ff3b3b">📈 Contributions (last 12 mo):</text>
-    <text x="345" y="428" font-size="15" font-weight="700" font-family="'SFMono-Regular',Consolas,'Liberation Mono',monospace" fill="#ffffff">1,364</text>
+    <text x="345" y="428" font-size="15" font-weight="700" font-family="'SFMono-Regular',Consolas,'Liberation Mono',monospace" fill="#ffffff">1,369</text>
     <text x="60" y="453" font-size="15" fill="#ff3b3b">📁 Public repositories:</text>
     <text x="345" y="453" font-size="15" font-weight="700" font-family="'SFMono-Regular',Consolas,'Liberation Mono',monospace" fill="#ffffff">49</text>
     <text x="60" y="478" font-size="15" fill="#ff3b3b">⭐ Total stars:</text>
@@ -41,7 +41,7 @@
     <text x="60" y="503" font-size="15" fill="#ff3b3b">👥 Followers / Following:</text>
     <text x="345" y="503" font-size="15" font-weight="700" font-family="'SFMono-Regular',Consolas,'Liberation Mono',monospace" fill="#ffffff">1 / 3</text>
     <text x="60" y="528" font-size="15" fill="#ff3b3b">📝 Commits in 2026:</text>
-    <text x="345" y="528" font-size="15" font-weight="700" font-family="'SFMono-Regular',Consolas,'Liberation Mono',monospace" fill="#ffffff">1,298</text>
+    <text x="345" y="528" font-size="15" font-weight="700" font-family="'SFMono-Regular',Consolas,'Liberation Mono',monospace" fill="#ffffff">1,303</text>
     <text x="60" y="546" font-size="10.5" fill="#777">Featured: most-starred non-fork repo. Languages: bytes across non-fork public repos. Auto-generated via GitHub API.</text>
   </g>
 </svg>
